@@ -8,6 +8,6 @@
 |  4 | Software design | ? | Testing | PPT needs to be split |
 |  5 | More detailed testing | ? | | |
 |  6 | Refactoring | ? | Testing | PPT needs to be split |
-|  7 | Continuous integration | ? | Coverave/CI | PPT needs to be refactored |
+|  7 | Continuous integration | ? | Coverage/CI | PPT needs to be refactored |
 |  8 | Reproducibility | ? | Reproducibility | |
 |  9 | Licensing | ? | Software Licensing | |
