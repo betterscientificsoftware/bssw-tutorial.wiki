@@ -1,13 +1,16 @@
 **Storyline:** You've inherited and ugly, legacy code base and you need to improve it to become a production tool.
 
-| Seq | Hands-On Topic | Lesson Directory | PowerPoint Modules | Notes |
-|----:|----------------|------------------|--------------------|-------|
-|  1 | Agile processes | ? | Agile Methodologies | |
-|  2 | Git workflows | ? | Git Workflows | |
-|  3 | Intro to testing | ? | Coverage/CI? | identifying testing gaps, assessing coverage; PPT needs to be refactored |
-|  4 | Software design | ? | Testing | PPT needs to be split |
-|  5 | More detailed testing | ? | | |
-|  6 | Refactoring | ? | Testing | PPT needs to be split |
-|  7 | Continuous integration | ? | Coverage/CI | PPT needs to be refactored |
-|  8 | Reproducibility | ? | Reproducibility | |
-|  9 | Licensing | ? | Software Licensing | |
+| Seq | Module Name | SC19 PPT(s) | Web Lesson(s) | Notes |
+|----:|-------------|-------------|---------------|-------|
+| 0 | Tutorial Introduction and Setup | 00-intro | | |
+| 1 | Overview | 01-overview | | |
+| 2 | Agile Project Management | 03-agile | | |
+| 3 | Git Workflows | 06-gitworkflows | | |
+| 4 | Introduction to Testing | 05-testing? | | identifying testing gaps, assessing coverage |
+| 5 | Software Design | 05-testing | | | PPT needs refactoring |
+| 6 | Testing Part 2 | 05-testing | | PPT needs refactoring |
+| 7 | Refactoring | ? | | |
+| 8 | Continuous Integration | 07-coverageci | | PPT needs refactoring |
+| 9 | Reproducibility | RFSciDAC 03-reproducibility | | |
+| 10 | Licensing | 02-licensing | | |
+| 11 | Summary | *none* | | |
