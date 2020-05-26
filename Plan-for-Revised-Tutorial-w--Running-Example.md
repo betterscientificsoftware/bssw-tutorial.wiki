@@ -2,7 +2,7 @@
 
 | Seq | Module Name | SC19 PPT(s) | Web Lesson(s) | Notes |
 |----:|-------------|-------------|---------------|-------|
-| 0 | Tutorial Introduction and Setup | 00-intro | | |
+| 0 | Tutorial Introduction and Setup | 00-intro | | Lesson probably needs to include github account acquisition and setup, required software installation (or remote access), etc. |
 | 1 | Overview | 01-overview | | |
 | 2 | Agile Project Management | 03-agile | | |
 | 3 | Git Workflows | 06-gitworkflows | | |
