@@ -9,8 +9,8 @@
 | 4 | Introduction to Testing | 05-testing? | | identifying testing gaps, assessing coverage |
 | 5 | Software Design | 05-testing | | | PPT needs refactoring |
 | 6 | Testing Part 2 | 05-testing | | PPT needs refactoring |
-| 7 | Refactoring | ? | | |
-| 8 | Continuous Integration | 07-coverageci | | PPT needs refactoring |
+| 7 | Continuous Integration | 07-coverageci | | PPT needs refactoring |
+| 8 | Refactoring | ? | | |
 | 9 | Reproducibility | RFSciDAC 03-reproducibility | | |
 | 10 | Licensing | 02-licensing | | |
 | 11 | Summary | *none* | | |
