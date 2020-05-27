@@ -1,4 +1,4 @@
-**Storyline:** You've inherited and ugly, legacy code base and you need to improve it to become a production tool.
+**Storyline:** You've inherited an ugly, legacy code base and you need to improve it to become a production tool.
 
 | Seq | Module Name | SC19 PPT(s) | Web Lesson(s) | Notes |
 |----:|-------------|-------------|---------------|-------|
