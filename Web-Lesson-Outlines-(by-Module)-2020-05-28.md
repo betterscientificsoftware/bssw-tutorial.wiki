@@ -55,27 +55,27 @@
 ***
 
 ## Refactoring
-*Lead: *
+*Lead:*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Reproducibility
-*Lead: *
+*Lead:*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Licensing
-*Lead: *
+*Lead:*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Summary
-*Lead: *
+*Lead:*
 ### Lesson Outline
 ### Notes on Future Content Revisions
