@@ -48,8 +48,32 @@
 ***
 
 ## Continuous Integration
-*Lead:*
+*Lead:* @markcmiller86
+### Notes:
+* Can maybe use material from [here](https://ecp-ci.gitlab.io/docs/tutorial/ecp_ci_startup.html)
+* Might be good to demo GitLab CI for sake of nod to ECP-CI but probably can't do that *and* GitHub example
 ### Lesson Outline
+* A CI *check* is not necessarily same as test. It may be but doesn't have to be.
+* What are your project's *priorities*?
+  * What configurations (OS, compilers, math libs, etc.)
+  * In the context of heat equation example...maybe initial value problems more important than boundary value?
+  * Bit-for-bit identical (easy) vs. fuzzy (harder)? 
+* Survey project's existing tests for candidates for CI.
+  * We have some known inputs and outputs already we can use
+* Identify dependencies and how they'll be instantiated when needed.
+  * Could have thread, MPI and/or GPU dependencies if we have parallel heat equation implementation
+* Identify services/resources to be used as well as their *constraints*.
+  * Free: Travis, CircleCI, Azure, ...
+  * ECP-CI resources
+* Example GitHub evolution
+  * Simple compilation check
+    * Write .travis.yml file
+  * Compilation and run linear steady state check
+    * Re-write .travis.yml file
+    * Re-factor CI control logic to avoid re-write of .travis.yml
+  * Could introduce an illustrative dependence such as Raja, Boost, PAPI counters or something
+* Define process for how to add new CI checks
+
 ### Notes on Future Content Revisions
 
 ***
