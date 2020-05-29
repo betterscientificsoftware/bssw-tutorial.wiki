@@ -31,7 +31,17 @@ For now, I just copied the existing outline for this talk, except that I added a
 ## Git Workflows
 *Lead:*
 ### Lesson Outline
+
+* Distributed version control
+* Centralized workflows
+* Branches
+* More advanced workflows
+* Choosing a workflow for our example
+  * Use cases for our example
+
 ### Notes on Future Content Revisions
+
+I started with the general outline for the existing git workflow talk, and added one bullet and one subbullet to speak directly to our example.
 
 ***
 
