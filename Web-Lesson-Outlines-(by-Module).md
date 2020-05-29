@@ -15,8 +15,17 @@
 ## Agile Project Management
 *Lead:*
 ### Lesson Outline
+* Small Team Models, Challenges.
+* Agile workflow management for small teams.
+  * Intro to terminology and approaches.
+  * Overview of Kanban.
+  * Free tools: Trello, GitHub.
+* Epic, story, task breakdown for common example
+* PSIP: Productivity and Sustainability Improvement Planning.
+
 ### Notes on Future Content Revisions
 
+For now, I just copied the existing outline for this talk, except that I added a bullet for speaking directly to our example.
 ***
 
 ## Git Workflows
