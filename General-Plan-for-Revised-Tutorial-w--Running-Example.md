@@ -14,3 +14,4 @@
 | 9 | Reproducibility | [09-reproducibility](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/09-reproducibility.pptx) | | |
 | 10 | Licensing | [10-licensing](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/10-licensing.pptx) | | |
 | 11 | Summary | 11-summary (new) | | |
+| 12 | Quick Review | 12-review (new) | | Post-lunch review, update kanban board, etc. Exact content will vary significantly depending on when lunch break falls.|
