@@ -1,6 +1,10 @@
 ## Tutorial Introduction and Setup
 *Lead: DavidB*
 ### Lesson Outline
+* Establish and setup GitHub account
+* *Other service accounts?*
+* *Access to development tools (local or remote)?*
+
 ### Notes on Future Content Revisions
 
 ***
@@ -8,6 +12,8 @@
 ## Overview
 *Lead: DavidB*
 ### Lesson Outline
+*No lessons for this module*
+
 ### Notes on Future Content Revisions
 
 ***
