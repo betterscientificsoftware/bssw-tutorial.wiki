@@ -10,12 +10,12 @@ Timeline:
 | 2 | 30 | Agile Project Management | [02-agile](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/02-agile.pptx) | | JimW (DavidR) | |
 | 3 | 15 | Git Workflows | [03-gitworkflows](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/03-gitworkflows.pptx) | | JimW (PatG, RinkuG) | |
 | *Break* | 15 | | | | | |
-| 5 | 45 | Software Design | [04-testing1](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/04-testing1.pptx), 05-design (new)| | AnshuD | Introduce essential testing1 ideas as needed |
-| 6 | 45 | Testing Part 2 | 06-testing2 (new) | | AnshuD |  |
+| 4 | 45 | Software Design | [04-testing1](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/04-testing1.pptx), 05-design (new)| | AnshuD | Introduce essential testing1 ideas as needed |
+| 5 | 45 | Testing Part 2 | 06-testing2 (new) | | AnshuD |  |
 | *Lunch* | 60 | | | | | |
-| ? | 15 | Quick Review | (new) | | JimW | |
-| 8 | 60 | Refactoring | 08-refactoring (new) | | AnshuD (DavidB) | |
+| 6 | 15 | Quick Review | (new) | | JimW | |
+| 7 | 60 | Refactoring | 08-refactoring (new) | | AnshuD (DavidB) | |
 | *Break* | 15 | | | | | |
-| 7 | 30 | Continuous Integration | [07-ci](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/07-ci.pptx) | | MarkM |  |
+| 8 | 30 | Continuous Integration | [07-ci](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/07-ci.pptx) | | MarkM |  |
 | 9 | 45 | Reproducibility | [09-reproducibility](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/09-reproducibility.pptx) | | DavidB (PatG, DavidR) | |
-| 11 | 15 | Summary | 11-summary (new) | | DavidB | |
+| 10 | 15 | Summary | 11-summary (new) | | DavidB | |
