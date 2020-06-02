@@ -1,4 +1,7 @@
-**Storyline:** You've inherited an ugly, legacy code base and you need to improve it to become a production tool.
+Timeline:
+* 9:30am CT - 12:45pm CT w/ 1x 15-minute break
+* 12:45pm CT - 1:45pm CT Lunch break
+* 1:45pm CT - 4:45pm CT w/ 1x 15-minute break
 
 | Seq | Duration | Module Name | PowerPoint File | Web Lesson(s) | Presenter (Alternates) | Notes |
 |----:|---------:|-------------|-----------------|---------------|------------------------|-------|
