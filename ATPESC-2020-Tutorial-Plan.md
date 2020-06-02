@@ -13,7 +13,7 @@ Timeline:
 | 4 | 45 | Software Design | [04-testing1](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/04-testing1.pptx), 05-design (new)| | AnshuD | Introduce essential testing1 ideas as needed |
 | 5 | 45 | Testing Part 2 | 06-testing2 (new) | | AnshuD |  |
 | *Lunch* | 60 | | | | | |
-| 6 | 15 | Quick Review | (new) | | JimW | |
+| 6 | 15 | Quick Review | 12-review | | JimW | Short post-lunch review; update kanban board, etc.|
 | 7 | 60 | Refactoring | 08-refactoring (new) | | AnshuD (DavidB) | |
 | *Break* | 15 | | | | | |
 | 8 | 30 | Continuous Integration | [07-ci](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/07-ci.pptx) | | MarkM |  |
