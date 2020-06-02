@@ -120,6 +120,14 @@ I started with the general outline for the existing git workflow talk, and added
 ## Licensing
 *Lead: DavidB*
 ### Lesson Outline
+* Choosing a software license
+* Documenting the license in your repository
+* Adding Developer Certificate of Origin sign-off to your repository
+* Other "community" files
+  - Code of Conduct
+  - Support
+  - Citation
+
 ### Notes on Future Content Revisions
 
 ***
@@ -127,4 +135,6 @@ I started with the general outline for the existing git workflow talk, and added
 ## Summary
 *Lead: DavidB*
 ### Lesson Outline
+*No lessons for this module*
+
 ### Notes on Future Content Revisions
