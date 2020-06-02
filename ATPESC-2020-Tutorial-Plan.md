@@ -5,7 +5,7 @@ Timeline:
 
 | Seq | Duration | Module Name | PowerPoint File | Web Lesson(s) | Presenter (Alternates) | Notes |
 |----:|---------:|-------------|-----------------|---------------|------------------------|-------|
-| 0 | 15 | Tutorial Introduction and Setup | [00-intro](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/00-intro.pptx) | | DavidB |  |
+| 0 | 15 | Tutorial Introduction and Setup | [00-intro](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/00-intro.pptx) |  | DavidB |  |
 | 1 | 30 | Overview | [01-overview](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/01-overview.pptx) | | KatherineR | | 
 | 2 | 30 | Agile Project Management | [02-agile](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/02-agile.pptx) | | JimW (DavidR) | |
 | 3 | 15 | Git Workflows | [03-gitworkflows](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/03-gitworkflows.pptx) | | JimW (PatG, RinkuG) | |
