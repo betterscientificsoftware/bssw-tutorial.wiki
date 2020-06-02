@@ -1,19 +1,19 @@
 ## Tutorial Introduction and Setup
-*Lead:*
+*Lead: DavidB*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Overview
-*Lead:*
+*Lead: DavidB*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Agile Project Management
-*Lead:*
+*Lead: JimW*
 ### Lesson Outline
 * Small Team Models, Challenges.
 * Agile workflow management for small teams.
@@ -29,7 +29,7 @@ For now, I just copied the existing outline for this talk, except that I added a
 ***
 
 ## Git Workflows
-*Lead:*
+*Lead: RinkuG and JimW*
 ### Lesson Outline
 
 * Distributed version control
@@ -46,21 +46,21 @@ I started with the general outline for the existing git workflow talk, and added
 ***
 
 ## Introduction to Testing
-*Lead:*
+*Lead: DeborahS and AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Software Design
-*Lead:*
+*Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Testing Part 2
-*Lead:*
+*Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
@@ -98,27 +98,27 @@ I started with the general outline for the existing git workflow talk, and added
 ***
 
 ## Refactoring
-*Lead:*
+*Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Reproducibility
-*Lead:*
+*Lead: PatG and DavidR*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Licensing
-*Lead:*
+*Lead: DavidB*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
 ## Summary
-*Lead:*
+*Lead: DavidB*
 ### Lesson Outline
 ### Notes on Future Content Revisions
