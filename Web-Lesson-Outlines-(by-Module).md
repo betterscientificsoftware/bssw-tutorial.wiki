@@ -1,4 +1,4 @@
-## Tutorial Introduction and Setup
+## 0. Tutorial Introduction and Setup
 *Lead: DavidB*
 ### Lesson Outline
 * Establish and setup GitHub account
@@ -9,7 +9,7 @@
 
 ***
 
-## Overview
+## 1. Overview
 *Lead: DavidB*
 ### Lesson Outline
 *No lessons for this module*
@@ -18,7 +18,7 @@
 
 ***
 
-## Agile Project Management
+## 2. Agile Project Management
 *Lead: JimW*
 ### Lesson Outline
 * Small Team Models, Challenges.
@@ -34,7 +34,7 @@
 For now, I just copied the existing outline for this talk, except that I added a bullet for speaking directly to our example.
 ***
 
-## Git Workflows
+## 3. Git Workflows
 *Lead: RinkuG and JimW*
 ### Lesson Outline
 
@@ -51,28 +51,28 @@ I started with the general outline for the existing git workflow talk, and added
 
 ***
 
-## Introduction to Testing
+## 4. Introduction to Testing
 *Lead: DeborahS and AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
-## Software Design
+## 5. Software Design
 *Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
-## Testing Part 2
+## 6. Testing Part 2
 *Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
-## Continuous Integration
+## 7. Continuous Integration
 *Lead:* @markcmiller86
 ### Notes:
 * Can maybe use material from [here](https://ecp-ci.gitlab.io/docs/tutorial/ecp_ci_startup.html)
@@ -103,21 +103,21 @@ I started with the general outline for the existing git workflow talk, and added
 
 ***
 
-## Refactoring
+## 8. Refactoring
 *Lead: AnshuD*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
-## Reproducibility
+## 9. Reproducibility
 *Lead: PatG and DavidR*
 ### Lesson Outline
 ### Notes on Future Content Revisions
 
 ***
 
-## Licensing
+## 10. Licensing
 *Lead: DavidB*
 ### Lesson Outline
 * Choosing a software license
@@ -132,9 +132,14 @@ I started with the general outline for the existing git workflow talk, and added
 
 ***
 
-## Summary
+## 11. Summary
 *Lead: DavidB*
 ### Lesson Outline
 *No lessons for this module*
 
+### Notes on Future Content Revisions
+
+## 12. Quick Review
+*Lead: JimW*
+### Lesson Outline
 ### Notes on Future Content Revisions
