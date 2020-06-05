@@ -106,7 +106,26 @@ I started with the general outline for the existing git workflow talk, and added
 ## 8. Refactoring
 *Lead: AnshuD*
 ### Lesson Outline
+* Terminology - reproducible vs. replicable
+* Past Science Controversies
+* Importance for HPC Specifically
+  * ACS TOMS
+  * SC20
+  * Increasing Attention to Computational Artifacts in other journals/confs.
+  * Mini-conclusion: Reproducibility is Integral to Development
+* HOWTO
+  * Don't prematurely optimize
+  * During development
+  * After development
+  * Side-bar on experimental design
+  * Side-bar on API design by contract
+  * During experiments
+  * After experiments
+* Other Resources
 ### Notes on Future Content Revisions
+* Needs note on recent Covid pandemic models - flattening the curve is important, but some quantitative models were not replicable
+* Needs examples of reproducibility outputs for codes doing this well - tagging, output header notes, reproducible build processes & internal storage of compile-options, nightly checks, etc.
+* Needs examples of adding these to a small test code.
 
 ***
 
