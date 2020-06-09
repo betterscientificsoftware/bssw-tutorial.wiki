@@ -10,8 +10,8 @@ Timeline:
 | 2 | 30 | Agile Project Management | [02-agile](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/02-agile.pptx) | | JimW (DavidR) | |
 | 3 | 15 | Git Workflows | [03-gitworkflows](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/03-gitworkflows.pptx) | | JimW (PatG, RinkuG) | |
 | *Break* | 15 | | | | | |
-| 4 | 45 | Software Design | [04-testing1](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/04-testing1.pptx), 05-design (new)| | AnshuD | Introduce essential testing1 ideas as needed |
-| 5 | 45 | Testing Part 2 | 06-testing2 (new) | | AnshuD |  |
+| 4 | 45 | Software Design | [04-design] ( https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/04-design.pptx)| | AnshuD |  |
+| 5 | 45 | Testing Part 2 | [05-testing](https://github.com/betterscientificsoftware/bssw-tutorial/blob/master/presentations/05-testing.pptx)  | | AnshuD |  |
 | *Lunch* | 60 | | | | | |
 | 6 | 15 | Quick Review | 12-review (new) | | JimW | Short post-lunch review; update kanban board, etc.|
 | 7 | 60 | Refactoring | 08-refactoring (new) | | AnshuD (DavidB) | |
