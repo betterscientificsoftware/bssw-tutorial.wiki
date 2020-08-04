@@ -13,3 +13,4 @@ SC20 will be exclusively online, for the first time ever.  Our "full-day" tutori
 | ?? | 30 | ?? |  Continuous Integration | |
 | ?? | 45 | ?? |  Reproducibility | |
 | ?? | 15 | ?? |  Summary | |
+| ?? |  0 | ?? | Software Licensing | |
